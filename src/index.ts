@@ -2,7 +2,7 @@ import { z } from "zod";
 
 // --- Service Config ---
 
-const SERVICE_NAME = "Domino's Pizza Ordering API";
+const SERVICE_NAME = "PizzAPI";
 const SERVICE_DESCRIPTION = `Order pizza from Domino's via a multi-step workflow. All orders are Carryout/pickup.
 
 Steps (call /run with the appropriate "action"):
